@@ -1442,7 +1442,7 @@ select {
 .form-note{color:#64748b;font-size:11px;line-height:1.5}
 .form-note i{color:#1597d4;margin-right:4px}
 .footer-email{color:#8bd9ff;font-size:13px;font-weight:600}
-.footer-grid{grid-template-columns:1.6fr repeat(3,1fr)}
+.footer-grid{grid-template-columns:1.5fr repeat(4,minmax(0,1fr))}
 .footer-bottom-content{gap:15px}
 .service-page-hero{padding:82px 0 76px;background:linear-gradient(135deg,#f4fbff 0%,#fff 60%,#edf8ff 100%)}
 .breadcrumb{color:#64748b;font-size:12px;margin-bottom:22px}

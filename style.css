@@ -2055,3 +2055,20 @@ select {
     color: #526174;
     opacity: 1;
 }
+
+
+/* Targeted WCAG contrast fixes for PageSpeed mobile accessibility audit */
+.service-kicker,
+.services-grid-primary .service-kicker {
+    color: #075985;
+}
+.service-card a,
+.services-grid-primary .service-card > a {
+    color: #075985;
+}
+.capability-card .portfolio-info a {
+    color: #075985;
+}
+.process-number {
+    color: #64748b;
+}

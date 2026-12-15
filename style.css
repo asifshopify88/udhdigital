@@ -2010,3 +2010,48 @@ select {
         flex-shrink: 0;
     }
 }
+
+
+/* Accessibility: improve text and control contrast on light backgrounds (WCAG AA) */
+.section-tag,
+.section-heading h2 span,
+.hero-content h1 span,
+.why-content h2 span,
+.about-content h2 span,
+.hero-badge,
+.nav-link:hover,
+.nav-link.active,
+.service-card a,
+.service-icon,
+.feature > i,
+.portfolio-info > span,
+.about-stats strong,
+.faq-question i,
+.contact-box > i {
+    color: #075985;
+}
+.hero-badge {
+    background: #e9f8ff;
+}
+.btn-primary,
+.nav-cta:hover {
+    background: #075985;
+    color: #ffffff;
+}
+.btn-primary:hover {
+    background: #064766;
+    color: #ffffff;
+}
+.btn-outline:hover {
+    border-color: #075985;
+    color: #075985;
+}
+.service-card a:hover,
+.footer-column a:hover {
+    color: #075985;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #526174;
+    opacity: 1;
+}

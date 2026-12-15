@@ -2072,3 +2072,85 @@ select {
 .process-number {
     color: #64748b;
 }
+
+
+/* =========================================================
+   FOOTER RESPONSIVE FIX — TABLET & MOBILE
+   Keep footer columns readable and prevent text collisions.
+========================================================= */
+@media (max-width: 850px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        row-gap: 34px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+        min-width: 0;
+    }
+
+    .footer-column {
+        min-width: 0;
+    }
+
+    .footer-column h4 {
+        overflow-wrap: normal;
+        word-break: normal;
+    }
+
+    .footer-column a {
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding-top: 48px;
+    }
+
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-bottom: 42px;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+    .footer-about p {
+        max-width: 100%;
+        margin: 18px 0;
+    }
+
+    .footer-column h4 {
+        margin-bottom: 14px;
+        font-size: 17px;
+    }
+
+    .footer-column a {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin-bottom: 11px;
+        line-height: 1.6;
+    }
+
+    .footer-social-links a i {
+        width: 18px;
+        margin-right: 7px;
+        text-align: center;
+    }
+
+    .footer-bottom-content {
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-bottom-content p {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}

@@ -138,3 +138,36 @@
 .project-review .review-stars{margin-bottom:7px;color:#f5a623;font-size:16px;letter-spacing:2px}
 .project-review p{margin:0 0 8px;color:#526174;font-size:12px;line-height:1.7}
 .project-review span{color:#1597d4;font-size:10px;font-weight:800}
+
+
+/* Accessibility: improve contrast for blue text and muted copy on light surfaces */
+.work-hero h1 span,
+.work-heading h2 span,
+.work-cta h2 span,
+.work-eyebrow,
+.project-category,
+.project-link,
+.work-note i {
+    color: #075985;
+}
+.work-hero-copy > p,
+.work-heading p,
+.project-body p,
+.work-note,
+.work-cta p {
+    color: #526174;
+}
+.work-hero-actions .btn,
+.work-filters .filter-btn,
+.work-filters .filter-btn:hover,
+.work-filters .filter-btn.active {
+    background: #075985;
+    border-color: #075985;
+    color: #ffffff;
+}
+.work-hero-actions .btn:hover,
+.work-filters .filter-btn:hover {
+    background: #064766;
+    border-color: #064766;
+    color: #ffffff;
+}

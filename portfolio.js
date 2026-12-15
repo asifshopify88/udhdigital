@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <h3>${escapeHTML(project.title)}</h3>
             <p>${escapeHTML(project.description)}</p>
             <div class="project-actions">${linkMarkup}</div>
-            ${project.review ? `<div class="project-review"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p>“${escapeHTML(project.review)}”</p><span>— Client Review</span></div>` : ""}
+            ${project.review ? `<div class="project-review"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p>“${escapeHTML(project.review)}”</p></div>` : ""}
           </div>
         </article>`;
     }).join("");

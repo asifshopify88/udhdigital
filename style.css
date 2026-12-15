@@ -1998,3 +1998,15 @@ select {
 .portfolio-page-grid .portfolio-info p { color: #64748b; font-size: 13px; margin-bottom: 22px; }
 .portfolio-page-grid .portfolio-info a { margin-top: auto; color: #1597d4; }
 .portfolio-page-note { max-width: 850px; margin: 28px auto 0; text-align: center; color: #64748b; font-size: 13px; line-height: 1.7; }
+
+/* Bahawalpur landing page: prevent desktop navigation labels from wrapping */
+@media (min-width: 851px) {
+    .bahawalpur-page .navbar {
+        gap: 18px;
+    }
+    .bahawalpur-page .navbar .nav-link,
+    .bahawalpur-page .navbar .nav-cta {
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+}

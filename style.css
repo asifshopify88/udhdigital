@@ -2154,3 +2154,41 @@ select {
         overflow-wrap: anywhere;
     }
 }
+
+
+/* Mobile footer: four equal-width columns arranged in two balanced rows */
+@media screen and (max-width: 600px) {
+    .footer .container.footer-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        column-gap: 22px;
+        row-gap: 30px;
+        align-items: start;
+    }
+
+    .footer .footer-about {
+        grid-column: 1 / -1 !important;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer .footer-column {
+        grid-column: auto !important;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .footer .footer-column h4 {
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: normal;
+    }
+
+    .footer .footer-column a {
+        width: auto;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+}

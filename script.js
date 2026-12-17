@@ -38,25 +38,5 @@ document.addEventListener("DOMContentLoaded", () => {
     const year = document.getElementById("currentYear");
     if (year) year.textContent = String(new Date().getFullYear());
 
-    const contactForm = document.getElementById("contactForm");
-    if (contactForm) {
-        contactForm.addEventListener("submit", (event) => {
-            event.preventDefault();
-            const data = new FormData(contactForm);
-            const value = (key) => String(data.get(key) || "").trim();
-            const message = [
-                "Hello UDH Digital, I would like to discuss a project.",
-                "",
-                "Name: " + value("name"),
-                "Email: " + value("email"),
-                "Website: " + (value("website") || "Not provided"),
-                "Request: " + value("service"),
-                "Preferred day/time: " + (value("preferred_time") || "Flexible"),
-                "",
-                "Project details: " + value("message")
-            ].join("\n");
-            const whatsappUrl = "https://wa.me/923027358710?text=" + encodeURIComponent(message);
-            window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-        });
-    }
+
 });

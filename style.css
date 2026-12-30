@@ -2350,3 +2350,65 @@ select {
     .hero-buttons .btn { width:100%; }
     .hero-trust { gap:16px 22px; }
 }
+
+
+/* Desktop hero alignment fix: center dashboard behind the three service cards */
+@media (min-width: 761px) {
+    .hero-visual {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 500px;
+        isolation: isolate;
+    }
+    .hero-dashboard {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: min(430px, 82%);
+        height: 300px;
+        margin: 0;
+        transform: translate(-50%, -50%) perspective(900px) rotateY(-7deg);
+        z-index: 0;
+    }
+    .service-connection {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        pointer-events: none;
+        overflow: visible;
+    }
+    .hero-visual .floating-card {
+        position: absolute;
+        z-index: 2;
+    }
+    .hero-visual .card-one {
+        top: 125px;
+        left: -5px;
+    }
+    .hero-visual .card-two {
+        top: 5px;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        transform: translateX(-50%);
+    }
+    .hero-visual .card-three {
+        top: 125px;
+        right: -5px;
+        bottom: auto;
+    }
+}
+@media (min-width: 761px) and (max-width: 1050px) {
+    .hero-visual { min-height: 440px; }
+    .hero-dashboard {
+        width: 78%;
+        height: 270px;
+    }
+    .hero-visual .card-one { left: -10px; }
+    .hero-visual .card-three { right: -8px; }
+}

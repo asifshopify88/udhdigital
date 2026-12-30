@@ -2334,6 +2334,7 @@ select {
     .hero-visual .card-three {
         position:relative;
         inset:auto;
+        transform:none;
         width:100%;
         max-width:none;
         min-height:68px;

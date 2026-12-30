@@ -2277,7 +2277,7 @@ select {
 .hero-visual .floating-card strong { line-height: 1.25; }
 .hero-visual .card-one { top: 42px; left: -5px; }
 .hero-visual .card-two { top: 5px; right: 12px; bottom: auto; }
-.hero-visual .card-three { right: -5px; bottom: 35px; }
+.hero-visual .card-three { top: 170px; right: -5px; bottom: auto; }
 .hero-visual .card-one i { color: #79b82a; background:#f0f9e8; }
 .hero-visual .card-three i { color: #087fc1; background:#e8f6ff; }
 

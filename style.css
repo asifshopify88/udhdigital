@@ -2489,3 +2489,23 @@ select {
     .hero { padding-bottom: 32px; }
     .services.section { padding-top: 38px; }
 }
+
+
+/* Final homepage spacing and connector refinement */
+@media (min-width: 761px) {
+    .hero { padding-bottom: 8px !important; }
+    .services.section { padding-top: 14px !important; }
+}
+@media (max-width: 760px) {
+    .hero { padding-bottom: 18px !important; }
+    .services.section { padding-top: 18px !important; }
+}
+.service-connection path {
+    fill: none !important;
+    stroke: #1597d4 !important;
+    stroke-width: 2.5 !important;
+    stroke-linecap: round !important;
+    stroke-dasharray: 2 8 !important;
+    opacity: .95 !important;
+}
+.service-connection circle { display: none !important; }

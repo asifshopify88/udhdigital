@@ -2192,3 +2192,137 @@ select {
         word-break: normal;
     }
 }
+
+
+/* Homepage hero refresh: three core services, retaining the existing site logo/header/footer */
+.hero-visual {
+    min-height: 500px;
+    isolation: isolate;
+}
+.hero-dashboard {
+    position: relative;
+    width: min(430px, 82%);
+    height: 300px;
+    padding: 16px;
+    border: 8px solid #14243c;
+    border-bottom-width: 18px;
+    border-radius: 18px 18px 12px 12px;
+    background: linear-gradient(145deg, #071b38, #123d68);
+    box-shadow: 0 28px 55px rgba(15, 45, 85, .24);
+    transform: perspective(900px) rotateY(-7deg);
+    z-index: 0;
+}
+.dashboard-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #dbeafe;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+.dashboard-top span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #55b9ed;
+}
+.dashboard-top b { margin-left: auto; font-size: 9px; }
+.dashboard-content { display: flex; gap: 16px; height: 225px; padding-top: 22px; }
+.dashboard-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 35px;
+    padding: 10px 8px;
+    border-radius: 8px;
+    background: rgba(255,255,255,.08);
+    color: #75c9f2;
+}
+.dashboard-main { flex: 1; min-width: 0; }
+.dashboard-main > small { color: #a8d8f3; font-size: 9px; letter-spacing: 1px; }
+.dashboard-chart {
+    height: 125px;
+    display: flex;
+    align-items: end;
+    justify-content: space-around;
+    gap: 9px;
+    margin-top: 12px;
+    padding: 10px 12px 0;
+    border-bottom: 1px solid rgba(190,225,255,.35);
+    background: repeating-linear-gradient(to bottom, transparent 0 30px, rgba(190,225,255,.12) 31px 32px);
+}
+.dashboard-chart i {
+    display: block;
+    width: 9%;
+    border-radius: 4px 4px 0 0;
+    background: linear-gradient(#43c4f4, #168bd0);
+}
+.dashboard-chart i:nth-child(1) { height: 32%; }
+.dashboard-chart i:nth-child(2) { height: 48%; }
+.dashboard-chart i:nth-child(3) { height: 40%; }
+.dashboard-chart i:nth-child(4) { height: 65%; }
+.dashboard-chart i:nth-child(5) { height: 57%; }
+.dashboard-chart i:nth-child(6) { height: 82%; }
+.dashboard-chart i:nth-child(7) { height: 96%; }
+.dashboard-lines { display:flex; gap:10px; margin-top:13px; }
+.dashboard-lines span { height:5px; width:28%; border-radius:5px; background:rgba(151,208,241,.35); }
+.hero-visual .floating-card {
+    z-index: 2;
+    max-width: 220px;
+    min-height: 76px;
+    border: 1px solid #e3f1fa;
+    box-shadow: 0 16px 36px rgba(15, 50, 85, .15);
+}
+.hero-visual .floating-card i { flex: 0 0 40px; font-size: 22px; }
+.hero-visual .floating-card strong { line-height: 1.25; }
+.hero-visual .card-one { top: 42px; left: -5px; }
+.hero-visual .card-two { top: 5px; right: 12px; bottom: auto; }
+.hero-visual .card-three { right: -5px; bottom: 35px; }
+.hero-visual .card-one i { color: #79b82a; background:#f0f9e8; }
+.hero-visual .card-three i { color: #087fc1; background:#e8f6ff; }
+
+@media (max-width: 1050px) {
+    .hero-grid { gap: 35px; }
+    .hero-visual { min-height: 440px; }
+    .hero-dashboard { width: 78%; height: 270px; }
+    .hero-visual .floating-card { max-width: 195px; padding: 11px 12px; }
+    .hero-visual .card-one { left: -10px; }
+    .hero-visual .card-three { right: -8px; }
+}
+@media (max-width: 760px) {
+    .hero { padding: 65px 0 55px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero-content { text-align: center; }
+    .hero-content h1 { font-size: clamp(36px, 9vw, 48px); letter-spacing: -1.4px; }
+    .hero-content > p { margin-left:auto; margin-right:auto; font-size:16px; }
+    .hero-buttons { justify-content:center; }
+    .hero-trust { justify-content:center; flex-wrap:wrap; gap:20px 30px; }
+    .hero-visual {
+        min-height: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 0 5px;
+    }
+    .hero-dashboard { display:none; }
+    .hero-visual .floating-card,
+    .hero-visual .card-one,
+    .hero-visual .card-two,
+    .hero-visual .card-three {
+        position:relative;
+        inset:auto;
+        width:100%;
+        max-width:none;
+        min-height:68px;
+        padding:12px 15px;
+        justify-content:flex-start;
+    }
+    .hero-visual .floating-card strong { font-size:14px; }
+    .hero-visual .floating-card small { font-size:12px; }
+}
+@media (max-width: 420px) {
+    .hero-content h1 { font-size:35px; }
+    .hero-buttons { flex-direction:column; align-items:stretch; }
+    .hero-buttons .btn { width:100%; }
+    .hero-trust { gap:16px 22px; }
+}

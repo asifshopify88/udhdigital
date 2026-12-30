@@ -2275,9 +2275,9 @@ select {
 }
 .hero-visual .floating-card i { flex: 0 0 40px; font-size: 22px; }
 .hero-visual .floating-card strong { line-height: 1.25; }
-.hero-visual .card-one { top: 42px; left: -5px; }
-.hero-visual .card-two { top: 5px; right: 12px; bottom: auto; }
-.hero-visual .card-three { top: 170px; right: -5px; bottom: auto; }
+.hero-visual .card-one { top: 125px; left: -5px; }
+.hero-visual .card-two { top: 5px; left: 50%; right: auto; bottom: auto; transform: translateX(-50%); }
+.hero-visual .card-three { top: 125px; right: -5px; bottom: auto; }
 .hero-visual .card-one i { color: #79b82a; background:#f0f9e8; }
 .hero-visual .card-three i { color: #087fc1; background:#e8f6ff; }
 
@@ -2285,7 +2285,29 @@ select {
     .hero-grid { gap: 35px; }
     .hero-visual { min-height: 440px; }
     .hero-dashboard { width: 78%; height: 270px; }
-    .hero-visual .floating-card { max-width: 195px; padding: 11px 12px; }
+    .service-connection {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    overflow: visible;
+    pointer-events: none;
+}
+.service-connection path {
+    fill: none;
+    stroke: #1597d4;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-dasharray: 2 9;
+    opacity: .9;
+}
+.service-connection circle {
+    fill: #ffffff;
+    stroke: #1597d4;
+    stroke-width: 3;
+}
+.hero-visual .floating-card { max-width: 195px; padding: 11px 12px; }
     .hero-visual .card-one { left: -10px; }
     .hero-visual .card-three { right: -8px; }
 }
@@ -2305,6 +2327,7 @@ select {
         padding: 0 5px;
     }
     .hero-dashboard { display:none; }
+    .service-connection { display:none; }
     .hero-visual .floating-card,
     .hero-visual .card-one,
     .hero-visual .card-two,
